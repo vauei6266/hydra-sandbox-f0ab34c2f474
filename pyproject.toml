@@ -9,3 +9,7 @@ extend-exclude = '''
 executionEnvironments = [
   { root = "lldb/packages/Python", pythonVersion = "3.8" }
 ]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
